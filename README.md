@@ -6,4 +6,4 @@ Beyond technical skills, this course examines where training data comes from and
 This course welcomes anyone interested in how AI systems work and in exercising more agency over these emerging technologies.
 
 
-I will use this repo to share python scripts.
+* I will use this repo to share python scripts.
